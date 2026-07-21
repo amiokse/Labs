@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\own3r\\source\\repos\\Rekyrsia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{947D0537-2AAC-4223-B0A0-275ED7A387B7}|Rekyrsia\\Rekyrsia.vcxproj|C:\\Users\\own3r\\source\\repos\\Rekyrsia\\Rekyrsia\\Rekyrsia.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{947D0537-2AAC-4223-B0A0-275ED7A387B7}|Rekyrsia\\Rekyrsia.vcxproj|solutionrelative:Rekyrsia\\Rekyrsia.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Rekyrsia.cpp",
+              "DocumentMoniker": "C:\\Users\\own3r\\source\\repos\\Rekyrsia\\Rekyrsia\\Rekyrsia.cpp",
+              "RelativeDocumentMoniker": "Rekyrsia\\Rekyrsia.cpp",
+              "ToolTip": "C:\\Users\\own3r\\source\\repos\\Rekyrsia\\Rekyrsia\\Rekyrsia.cpp",
+              "RelativeToolTip": "Rekyrsia\\Rekyrsia.cpp",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-11T19:33:00.554Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

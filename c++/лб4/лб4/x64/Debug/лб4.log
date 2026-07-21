@@ -1,0 +1,3 @@
+﻿  лб4.cpp
+C:\Users\own3r\source\repos\лб4\лб4\лб4.cpp(5,11): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+  лб4.vcxproj -> C:\Users\own3r\source\repos\лб4\x64\Debug\лб4.exe

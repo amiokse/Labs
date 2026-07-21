@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\own3r\\source\\repos\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7616A60A-780C-4822-BB72-3183FBACF4F4}|\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp.vcxproj|C:\\Users\\own3r\\source\\repos\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7616A60A-780C-4822-BB72-3183FBACF4F4}|\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp.vcxproj|solutionrelative:\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp.cpp",
+              "DocumentMoniker": "C:\\Users\\own3r\\source\\repos\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp.cpp",
+              "RelativeDocumentMoniker": "\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp.cpp",
+              "ToolTip": "C:\\Users\\own3r\\source\\repos\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp.cpp",
+              "RelativeToolTip": "\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp\\\u0417\u0410\u041D\u042F\u0422\u0418\u0415_2_Calculator_cpp.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-23T09:25:09.348Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

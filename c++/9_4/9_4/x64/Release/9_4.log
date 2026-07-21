@@ -1,0 +1,6 @@
+﻿  Car.cpp
+  main.cpp
+C:\Users\own3r\source\repos\9_4\9_4\main.cpp(24,5): error C2084: функция "int main(void)" уже имеет текст реализации
+      C:\Users\own3r\source\repos\9_4\9_4\main.cpp(3,5):
+      см. предыдущее определение "main"
+  

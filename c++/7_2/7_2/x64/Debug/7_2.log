@@ -1,0 +1,4 @@
+﻿  7_2.cpp
+C:\Users\own3r\source\repos\7_2\7_2\7_2.cpp(6,11): warning C4305: =: усечение из "double" в "float"
+C:\Users\own3r\source\repos\7_2\7_2\7_2.cpp(10,11): warning C4305: =: усечение из "double" в "float"
+  7_2.vcxproj -> C:\Users\own3r\source\repos\7_2\x64\Debug\7_2.exe
